@@ -3,7 +3,7 @@ public class HelloWorld {
 
 		System.out.println("Hello World from branch feature1 :)");
 
-		System.out.println("Hello World from branch feature2 :)");
+		System.out.println("Hello World from branch feature4 :)");
 
 	}
 }
